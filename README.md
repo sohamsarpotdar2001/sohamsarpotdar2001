@@ -14,6 +14,9 @@
   <a href="https://www.linkedin.com/in/soham-sarpotdar">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
+  <a href="https://sohamsarpotdar.vercel.app/">
+    <img src="https://img.shields.io/badge/Website-Visit-brightgreen?style=for-the-badge" alt="Website">
+  </a>
 </p>
 
 </div>
